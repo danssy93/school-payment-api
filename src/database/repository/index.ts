@@ -11,3 +11,5 @@ export * from './guardian.repository';
 export * from './feeCategory.repository';
 export * from './feeDiscount.repository';
 export * from './feeStructure.repository';
+export * from './invoice.repository';
+export * from './invoiceItems.repository';

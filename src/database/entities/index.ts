@@ -12,3 +12,6 @@ export * from './studentEnrollment.entity';
 export * from './feeCategory.entity';
 export * from './feeStructure.entity';
 export * from './feeDiscount.entity';
+export * from './invoice.entity';
+export * from './invoiceItems.entity';
+export * from './invoiceSequence.entity';

@@ -15,6 +15,8 @@ import {
   FeeDiscount,
   FeeStructure,
   User,
+  Invoice,
+  InvoiceItem,
 } from './entities';
 
 @Module({
@@ -50,6 +52,8 @@ export class DatabaseModule {
       FeeCategory,
       FeeDiscount,
       FeeStructure,
+      Invoice,
+      InvoiceItem,
     ]);
   }
 }
